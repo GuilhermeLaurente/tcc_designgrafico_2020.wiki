@@ -1,0 +1,1 @@
+[Handmade Eletronic Music - Nicolas Collins](http://loliel.narod.ru/DIY.pdf)
